@@ -1,0 +1,26 @@
+<html>
+<head>
+<script>
+  // This event fires as soon as the HTML is loaded and parsed
+  window.addEventListener('DOMContentLoaded', () => {
+    
+    // 1. Define your random color helper
+    function random(number) {
+      return Math.floor(Math.random() * (number + 1));
+    }
+
+    // 2. Generate the color string
+    const rndCol = `rgb(${random(255)}, ${random(255)}, ${random(255)})`;
+    
+    // 3. Apply it to the body immediately
+    document.body.style.backgroundColor = rndCol;
+
+    console.log("Page refreshed! New color applied:", rndCol);
+  });
+</script>
+</head>
+
+<body>
+  
+</body>
+</html>
